@@ -31,7 +31,7 @@ public static class Jogo
 
         else if (escolhaJogador == ESCOLHA_PAPEL)
         {
-            Console.Write("Papel vs");
+            Console.Write("Papel vs ");
 
             if (escolhaComputador == ESCOLHA_TESOURA)
             {
@@ -40,21 +40,27 @@ public static class Jogo
             }
             else if (escolhaComputador == ESCOLHA_PEDRA)
             {
-                Console.Write("Pedra");
+                Console.WriteLine("Pedra");
                 Console.WriteLine("Voce Venceu!");
             }
         }
 
         else if (escolhaJogador == ESCOLHA_TESOURA)
         {
-            Console.WriteLine("Tesoura vs ");
+            Console.Write("Tesoura vs ");
 
             if (escolhaComputador == ESCOLHA_PAPEL)
             {
                 Console.WriteLine("Papel");
                 Console.WriteLine("Voce Venceu!");
             }
+            else if (escolhaComputador == ESCOLHA_PEDRA)
+            {
+                Console.WriteLine("Pedra");
+                Console.WriteLine("O Computador Venceu!");
+            }
         }
+
         Console.WriteLine("-----------------------------");
     }
 }
